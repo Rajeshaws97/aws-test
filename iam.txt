@@ -1,0 +1,54 @@
+ What IAM Does
+Manage Users and Groups:
+
+Create individual user accounts for people accessing your AWS resources.
+
+Group users and assign permissions to groups.
+
+Permissions and Policies:
+
+Use policies (written in JSON) to define who can do what with which AWS resources.
+
+Attach policies to users, groups, or roles.
+
+Roles:
+
+IAM roles allow AWS services or users from trusted accounts to access your resources.
+
+Essential for applications, EC2 instances, or Lambda functions to access other services securely.
+
+Multi-Factor Authentication (MFA):
+
+Adds an extra layer of security by requiring not just a password but also a second form of verification.
+
+Temporary Credentials:
+
+Useful for federated access (e.g., login via Google, Active Directory) or cross-account access using STS (Security Token Service).
+
+🛠️ Common Use Cases
+Grant a developer access to only S3 and EC2.
+
+Allow an application running on EC2 to access S3 without storing credentials.
+
+Set up federated access so employees can log in with existing corporate credentials.
+
+Enforce least privilege access for better security posture.
+
+🧱 Key IAM Components
+Component	Description
+User	Individual identity (person or service) with credentials
+Group	Collection of users with shared policies
+Role	AWS identity with specific permissions assumed by entities
+Policy	Document that defines permissions (written in JSON)
+
+If you're setting up IAM for the first time, it's good to:
+
+Create IAM users for each individual.
+
+Use groups to manage permissions at scale.
+
+Avoid using the root account for daily tasks.
+
+Enable MFA on all accounts.
+
+Use roles for services or external access.
